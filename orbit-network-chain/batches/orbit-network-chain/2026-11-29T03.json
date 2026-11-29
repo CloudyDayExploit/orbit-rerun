@@ -1,0 +1,23 @@
+{
+  "count": 12,
+  "first_seq": 5,
+  "hour": "2026-11-29T03",
+  "last_seq": 16,
+  "leaves": [
+    "e9ce52e48908f6fd9be3284fa774d9e7159c6723c16952fd71582d06debd019e",
+    "ada4d7581ffbf8408bf9e28677f79c2b9b3003edd86ddbb6eeabdfcb37c33d9d",
+    "8de13c80aea30bdc312b34426e6c1f979c662c1f59a35b7980f5f284cb6a08c7",
+    "f163aee83ce33b513d40b9497edb9905beb2c8d7377b6aec76bcaf0c49fa676d",
+    "ee0bcec6325e96b9ae792afe111774f3566588e8ec451072e7f511ec256ce732",
+    "ceb86e9ed2622b3e3a9d92fef2e4e157c0432122f197cfb43a3c6e505f40f1de",
+    "bb5dcf5e724a06692f454b0e7f2c2b392b59ebe42fdd2dab3e5fb4902ad904c0",
+    "12c0f3e4da2925ea281b7c8cfa45c45cee0ead3ff4b83e1428eb327af4ad2787",
+    "5a9a637ee7fbdb7ce5cd897ee6a0cd5809123927f2a0e76a7b8b89ef46d57ac3",
+    "f26cca2781d2beb90c39fcc9d0c39ce4b855a393ffe09726a99f06ce9522d636",
+    "b31abda0b7beef97007157f557a4a64bd0d74351a7682fc7c1e3d81d4cf0e601",
+    "66146c955958f6d3ab8fe902a42e7ef8da354ae969af5beca7faf665173870ba"
+  ],
+  "root": "fbb36e15ae3fb22d088e76f7b7f8e8da3fd3b3af4aa6df318357c0fa282ceab7",
+  "stream": "orbit-network-chain",
+  "v": 1
+}
