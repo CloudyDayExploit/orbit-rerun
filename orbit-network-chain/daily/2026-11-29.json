@@ -2,7 +2,10 @@
   "batch_roots": [
     "531e87a2b465c2c6075ad6740e3a9e39888586b1acc49ec3b34dced41e1e6085",
     "9c24ad7079d1660286e8e1a78197b52d9000f2680e97704aa71844ba781ae363",
-    "fbb36e15ae3fb22d088e76f7b7f8e8da3fd3b3af4aa6df318357c0fa282ceab7"
+    "569edfa8050411784ec00ccef1ca5b2f8e33b8007974ba5e0bc6ffb14907d1e4",
+    "d001f879e361d60ac0e50149eb254ddb56f14726b6daa9728552093a9c352733",
+    "998af526a7b5906ac62314b8b351f9f0250e89c63ea376b5c56fb14fd0884c8b",
+    "38062302d1da4861d1a47ed43341adf207d31044eb6849fee8948e0fe702f46b"
   ],
   "batches": [
     {
@@ -16,17 +19,32 @@
       "root": "9c24ad7079d1660286e8e1a78197b52d9000f2680e97704aa71844ba781ae363"
     },
     {
-      "count": 12,
+      "count": 25,
       "hour": "2026-11-29T03",
-      "root": "fbb36e15ae3fb22d088e76f7b7f8e8da3fd3b3af4aa6df318357c0fa282ceab7"
+      "root": "569edfa8050411784ec00ccef1ca5b2f8e33b8007974ba5e0bc6ffb14907d1e4"
+    },
+    {
+      "count": 37,
+      "hour": "2026-11-29T04",
+      "root": "d001f879e361d60ac0e50149eb254ddb56f14726b6daa9728552093a9c352733"
+    },
+    {
+      "count": 20,
+      "hour": "2026-11-29T05",
+      "root": "998af526a7b5906ac62314b8b351f9f0250e89c63ea376b5c56fb14fd0884c8b"
+    },
+    {
+      "count": 26,
+      "hour": "2026-11-29T06",
+      "root": "38062302d1da4861d1a47ed43341adf207d31044eb6849fee8948e0fe702f46b"
     }
   ],
-  "daily_root": "b0c7737495adfbd9b64ddb2b51546b6e8b66425c6dfc2f163cbcddd4f5402abe",
+  "daily_root": "3c0bcd3ee4b6a63730516a4a7a8d14802128dd94c908c2c9f3d9dcf79d408cbf",
   "day": "2026-11-29",
-  "merkle_root": "20b7246a0e1172fca183c09a0a86e18f9df418ef9647be9365c54216c6040996",
+  "merkle_root": "edc45e15118cae0f4687073e369d77677d5518de870ee9ea9016f6a873993d72",
   "name": "ORBIT Network Chain",
   "prev_daily_root": null,
-  "root_sig": "tCKtLesyc8ioDZINSFubN7bRIeJoGvVMvTMmu2tyx2zTXyEa5U/99MyWD6orNIFWS6+x8nCTJ2BtdqdE8pf4Cg==",
+  "root_sig": "k5UkNvY5VTIXhoOGiVSH9z560/hYWJD0c3MlI3BGTw+m2Ka/zf3A01O8bt8AbGWbSx7/gXxKuhrfITLkGDSZCQ==",
   "root_signer": "98e6e1d9ca15ff36",
   "v": 1
 }
