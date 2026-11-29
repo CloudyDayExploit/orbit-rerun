@@ -1,0 +1,26 @@
+{
+  "batch_roots": [
+    "531e87a2b465c2c6075ad6740e3a9e39888586b1acc49ec3b34dced41e1e6085",
+    "9c24ad7079d1660286e8e1a78197b52d9000f2680e97704aa71844ba781ae363"
+  ],
+  "batches": [
+    {
+      "count": 3,
+      "hour": "2026-11-29T01",
+      "root": "531e87a2b465c2c6075ad6740e3a9e39888586b1acc49ec3b34dced41e1e6085"
+    },
+    {
+      "count": 2,
+      "hour": "2026-11-29T02",
+      "root": "9c24ad7079d1660286e8e1a78197b52d9000f2680e97704aa71844ba781ae363"
+    }
+  ],
+  "daily_root": "dca5d3947266e72edf04c7f604d8b2d89e7b22371588ba4778a1b999792b9ee2",
+  "day": "2026-11-29",
+  "merkle_root": "e9b1a3586541fb41315a0ca1fd2d173e2c5833a2140322d9eee8fd1ea7d264cf",
+  "name": "ORBIT Network Chain",
+  "prev_daily_root": null,
+  "root_sig": "/mfXqSxLC7uUYxt6S/Ce1hYaCPVGUaYzMj1JfgFAmvjbf/giWxI0BYnvaNtqeBHbtDUsmqIgQC5eYkE4BMJyCw==",
+  "root_signer": "98e6e1d9ca15ff36",
+  "v": 1
+}
