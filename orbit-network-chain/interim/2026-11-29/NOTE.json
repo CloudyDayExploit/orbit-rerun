@@ -1,0 +1,21 @@
+{
+  "correction_entry_hash": "810e171740905b9ab1d2ba7c07409010040bbaf30b8f451f783db9c5b2e3174a",
+  "correction_seq": 187,
+  "daily_record_sha256": "0571e48ee7966330897799b8289a97ecc100123180271383d60e7d69bec4e513",
+  "day": "2026-11-29",
+  "ots_proof_sha256": "c24a23fdc12b8eb0ed19d1dd6db9b89cbe36d756f9e12a32bf012d758260d813",
+  "premature_daily_root": "3c0bcd3ee4b6a63730516a4a7a8d14802128dd94c908c2c9f3d9dcf79d408cbf",
+  "preserved_files": [
+    "daily-record.json",
+    "daily_root.txt",
+    "daily_root.txt.ots"
+  ],
+  "removed_provisional_batch": {
+    "hour": "2026-11-29T10",
+    "leaves": 2,
+    "root": "2b1a88f04511d18a08724e42098ea7cafbdde54991ea13e80dc096e2e9a99405"
+  },
+  "rule": "Closed-period anchoring (DESIGN.md \u00a75, added 2026-11-29): batches and daily roots cover fully elapsed periods only; a signed daily record is final.",
+  "signed_at_utc": "2026-11-29T06:36:30Z",
+  "what": "Interim anchoring artifacts for a daily root signed before its day had elapsed (premature stamp), withdrawn by the ledger.correction entry named below. Preserved, not deleted: the interim root did exist and was publicly anchored."
+}
