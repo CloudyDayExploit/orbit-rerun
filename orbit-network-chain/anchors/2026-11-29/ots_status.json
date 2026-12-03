@@ -2,13 +2,13 @@
   "day": "2026-11-29",
   "daily_root": "cf869cc79ba91d2fd1b3c3bb2c84f60a02d1534c384bf96dbf04a2e60a5fda90",
   "state": "calendar_attested",
-  "stamped_at_utc": "2026-12-03T12:23:40Z",
+  "stamped_at_utc": "2026-12-01T12:25:01Z",
   "bitcoin_block_height": null,
   "bitcoin_block_heights": [],
-  "proof_sha256": "fe1973e563a5d001c2c3538a8861e893a82caddeb6d98bb9416805c00c9c0c05",
-  "last_checked_utc": "2026-12-03T12:23:43Z",
+  "proof_sha256": "ba162531971b131b0b61eb6504123212959c7f3ae0286e6efa7f5e0a260df73f",
+  "last_checked_utc": "2026-12-01T12:25:10Z",
   "replaced_stale_proof": {
-    "old_proof_sha256": "ba162531971b131b0b61eb6504123212959c7f3ae0286e6efa7f5e0a260df73f",
+    "old_proof_sha256": "649f842a8aaece2348fd633d7d78559146b3dfc9f208b987bc5fc637359a07a9",
     "old_stamped_digest": null,
     "reason": "daily root changed (batches grew after first stamp)"
   }
