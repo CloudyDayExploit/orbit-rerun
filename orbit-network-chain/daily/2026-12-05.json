@@ -1,0 +1,116 @@
+{
+  "batch_roots": [
+    "ee0a2e5575f6c08c9efcf5302292e8ccf714bec1a9df68e3bbfd1968a826854a",
+    "c99bc642dc2fecff55214422f592bc81057fc65c757ada270afbd206474cfcc4",
+    "803b3773f8befbe104f723f66f9dacb3a6906dbdffd3582d82c312896b405283",
+    "221115c0c6dfceaf4ae1ad4e6bf2b084fe8faceb3ed1aea6f9b38a29f28075a0",
+    "fb810ee5403788e850a96e0929f71e59b029e09225154bf3ac96a1e9c4b6ae44",
+    "dd0d89c8396a8758dbf26f3e9fa9c5db5e9bbc071680155e0ce0950106209ed5",
+    "82c62f90cafc00599d6f15ad58ea0161dace9b0c9bdb8c2256cfdac3e85f7afa",
+    "a061c377d8fc44839e00ded10b53ce9f41fcf56474a93db0e21491d759943ea9",
+    "09b7c5faf7a44991efaf3a6c07085bd597d4a6a6ad5ee799e99801bcf1aa5a9a",
+    "96fccc9f856dc00327d76fa16fd618bd92de0d6a4f34cbc159fd0a593e524296",
+    "844ea51c33a17f4743c781f40b5fdb86f7136ba9e46846eeb87c8f5c52a64e25",
+    "a040cc0702f9c7d1eebe78b65276d02c7542c7b469284e05f201a101cabbfb38",
+    "20e92e5fd4ef0d52b94a3591653ba780770468b6d534d2f79d9528e537ba160b",
+    "5a44f1b950ba27a42b527ee4083874590f9a6bb2659126d9237767097701b7e6",
+    "665616e119832939280b40d7df6c3a3109772f7b51b2725ae9887eae4df60911",
+    "bf96135f4bc597dc40664758f684533b99dc8fe0480500dc30e707e02cbafc16",
+    "a735a762f1914d45c0eaacc5528fab6804912c1f6c6376be09bd1d108d54d7f8"
+  ],
+  "batches": [
+    {
+      "count": 18,
+      "hour": "2026-12-05T00",
+      "root": "ee0a2e5575f6c08c9efcf5302292e8ccf714bec1a9df68e3bbfd1968a826854a"
+    },
+    {
+      "count": 55,
+      "hour": "2026-12-05T01",
+      "root": "c99bc642dc2fecff55214422f592bc81057fc65c757ada270afbd206474cfcc4"
+    },
+    {
+      "count": 110,
+      "hour": "2026-12-05T02",
+      "root": "803b3773f8befbe104f723f66f9dacb3a6906dbdffd3582d82c312896b405283"
+    },
+    {
+      "count": 116,
+      "hour": "2026-12-05T03",
+      "root": "221115c0c6dfceaf4ae1ad4e6bf2b084fe8faceb3ed1aea6f9b38a29f28075a0"
+    },
+    {
+      "count": 78,
+      "hour": "2026-12-05T04",
+      "root": "fb810ee5403788e850a96e0929f71e59b029e09225154bf3ac96a1e9c4b6ae44"
+    },
+    {
+      "count": 64,
+      "hour": "2026-12-05T05",
+      "root": "dd0d89c8396a8758dbf26f3e9fa9c5db5e9bbc071680155e0ce0950106209ed5"
+    },
+    {
+      "count": 28,
+      "hour": "2026-12-05T06",
+      "root": "82c62f90cafc00599d6f15ad58ea0161dace9b0c9bdb8c2256cfdac3e85f7afa"
+    },
+    {
+      "count": 3,
+      "hour": "2026-12-05T07",
+      "root": "a061c377d8fc44839e00ded10b53ce9f41fcf56474a93db0e21491d759943ea9"
+    },
+    {
+      "count": 2,
+      "hour": "2026-12-05T09",
+      "root": "09b7c5faf7a44991efaf3a6c07085bd597d4a6a6ad5ee799e99801bcf1aa5a9a"
+    },
+    {
+      "count": 5,
+      "hour": "2026-12-05T11",
+      "root": "96fccc9f856dc00327d76fa16fd618bd92de0d6a4f34cbc159fd0a593e524296"
+    },
+    {
+      "count": 1,
+      "hour": "2026-12-05T12",
+      "root": "844ea51c33a17f4743c781f40b5fdb86f7136ba9e46846eeb87c8f5c52a64e25"
+    },
+    {
+      "count": 3,
+      "hour": "2026-12-05T15",
+      "root": "a040cc0702f9c7d1eebe78b65276d02c7542c7b469284e05f201a101cabbfb38"
+    },
+    {
+      "count": 3,
+      "hour": "2026-12-05T16",
+      "root": "20e92e5fd4ef0d52b94a3591653ba780770468b6d534d2f79d9528e537ba160b"
+    },
+    {
+      "count": 2,
+      "hour": "2026-12-05T18",
+      "root": "5a44f1b950ba27a42b527ee4083874590f9a6bb2659126d9237767097701b7e6"
+    },
+    {
+      "count": 5,
+      "hour": "2026-12-05T20",
+      "root": "665616e119832939280b40d7df6c3a3109772f7b51b2725ae9887eae4df60911"
+    },
+    {
+      "count": 2,
+      "hour": "2026-12-05T21",
+      "root": "bf96135f4bc597dc40664758f684533b99dc8fe0480500dc30e707e02cbafc16"
+    },
+    {
+      "count": 3,
+      "hour": "2026-12-05T23",
+      "root": "a735a762f1914d45c0eaacc5528fab6804912c1f6c6376be09bd1d108d54d7f8"
+    }
+  ],
+  "daily_root": "85f302d6810a286193b09bd3231a7cf395b97fc33121a3cc7602bede1c2d7983",
+  "day": "2026-12-05",
+  "merkle_root": "124f31576484a589573661862c915bba5b6f430da24249c8abf70284bd23098a",
+  "name": "ORBIT Network Chain",
+  "prev_daily_root": "a7fe0633b136eb1c97eb704a0ef566a597bd3a0589ae59e2d971e7a504ba61d0",
+  "root_sig": "qErmDZcxidu4Ns9Zl0/0wUc0fbMuZjco+m4ZkEb8GeRWJrDHPfh4PQ3aEAColqRyOntu8K6echcJbRJ3+D64DQ==",
+  "root_signer": "98e6e1d9ca15ff36",
+  "v": 1
+}
