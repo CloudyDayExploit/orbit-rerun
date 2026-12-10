@@ -1,0 +1,14 @@
+{
+  "count": 3,
+  "first_seq": 1589,
+  "hour": "2026-12-09T23",
+  "last_seq": 1591,
+  "leaves": [
+    "87ff20414243f10030778d16ea73245130158ca61103bbe20bd069b835e93464",
+    "efe512c14a75a2d1a73982dea5db521f6bc0ca119bbe7d2ecde0fa2fb0c90f04",
+    "e80ae99cbea50da56cf00b2bbdae2ce6f3d9bb24212e95603b900ce7825f3997"
+  ],
+  "root": "bd9fc38b89a9dffd72a21c11cdc88c0dd2f00453048e97616ebdf73cc7006868",
+  "stream": "orbit-network-chain",
+  "v": 1
+}
