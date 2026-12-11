@@ -6,6 +6,6 @@
   "bitcoin_block_height": null,
   "bitcoin_block_heights": [],
   "proof_sha256": "c05a8a9a8171007929643c717bec2212fe730f126654941ba9141ccc604296b5",
-  "last_checked_utc": "2026-12-09T14:24:52Z",
+  "last_checked_utc": "2026-12-11T12:55:30Z",
   "repair_note": "Replacement proof. The original proof (proof_sha256 26be10f8931c84825ee79d226fd3b890ceb61e4d027f8089ee7bbaef704d7d2d, stamped 2026-12-08T12:21:00Z, calendar_attested) existed only in the local mirror and was deleted on 2026-12-09 by the anchor script's stale-proof path during the upgrade watch (its file_digest check raises in this environment, so every proof reads as stale), with the immediate re-stamp failing on calendar timeouts. This replacement was stamped 2026-12-09; the daily root is unchanged and remains the signed root in the chain."
 }

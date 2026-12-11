@@ -1,11 +1,15 @@
 {
   "day": "2026-11-29",
   "daily_root": "cf869cc79ba91d2fd1b3c3bb2c84f60a02d1534c384bf96dbf04a2e60a5fda90",
-  "state": "calendar_attested",
+  "state": "bitcoin_attested",
   "stamped_at_utc": null,
-  "bitcoin_block_height": null,
-  "bitcoin_block_heights": [],
-  "proof_sha256": "c3383dc4658124e46d53f04e78adbe03d1293c297c4fc9739189296642f155cc",
-  "last_checked_utc": "2026-12-09T13:41:10Z",
+  "bitcoin_block_height": 979162,
+  "bitcoin_block_heights": [
+    979162,
+    979161,
+    979159
+  ],
+  "proof_sha256": "df391293bb8aae7189904eb4d2967a01b08130b1a852d3dbe44707ed05dd07ae",
+  "last_checked_utc": "2026-12-11T12:54:22Z",
   "repair_note": "ots_status.json was overwritten with state=failed on 2026-12-09 when an upgrade-watch re-stamp failed (calendar timeouts) after the anchor script's stale-proof path removed the local proof copy. The node proof was intact and is restored byte-identical (sha256 matches the 2026-12-07 record); this status was regenerated from the proof itself. stamped_at_utc of the restored proof is not recoverable from the proof file and is left null rather than guessed."
 }
