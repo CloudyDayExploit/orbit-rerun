@@ -6,7 +6,7 @@
   "bitcoin_block_height": null,
   "bitcoin_block_heights": [],
   "proof_sha256": "a5a6701ba1bc03f32471579ac79fe6cb9ba2d1cfc94d15f60bf113cbcefad49d",
-  "last_checked_utc": "2026-12-11T12:55:52Z",
+  "last_checked_utc": "2026-12-12T12:42:09Z",
   "replaced_stale_proof": {
     "old_proof_sha256": "3134ee51fe72e2dee7cc384e64674cd0144361b3f624dfdea6815c68efc42181",
     "old_stamped_digest": null,
