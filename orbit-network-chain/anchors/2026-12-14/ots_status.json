@@ -1,0 +1,10 @@
+{
+  "day": "2026-12-14",
+  "daily_root": "e8ed84c3f64a71efd6f5dbbdf0e6b60453c2ef9b40d6af7966b30cefd670c210",
+  "state": "calendar_attested",
+  "stamped_at_utc": "2026-12-15T12:21:13Z",
+  "bitcoin_block_height": null,
+  "bitcoin_block_heights": [],
+  "proof_sha256": "110cb0a470addb801896933b8e8373f29ed4e9a0819e7d5082692642f5fa2f03",
+  "last_checked_utc": "2026-12-15T12:35:00Z"
+}
