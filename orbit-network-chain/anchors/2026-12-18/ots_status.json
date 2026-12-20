@@ -1,10 +1,14 @@
 {
   "day": "2026-12-18",
   "daily_root": "40db8dd0441204d6e36b96115ab80c764329533d23e3f6472169f2fcc6342445",
-  "state": "calendar_attested",
+  "state": "bitcoin_attested",
   "stamped_at_utc": "2026-12-19T12:21:06Z",
-  "bitcoin_block_height": null,
-  "bitcoin_block_heights": [],
-  "proof_sha256": "decbe95e3213bc83ab838671435f638d9dab1059a482372014ca57089ad0c14e",
-  "last_checked_utc": "2026-12-19T12:21:20Z"
+  "bitcoin_block_height": 980796,
+  "bitcoin_block_heights": [
+    980796,
+    980817,
+    980847
+  ],
+  "proof_sha256": "1d3b866f6995109acc8956a79c9b76559d02e78d01ee843601e03014d580ded6",
+  "last_checked_utc": "2026-12-20T13:00:14Z"
 }
