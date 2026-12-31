@@ -1,0 +1,98 @@
+{
+  "batch_roots": [
+    "9f0eb0ea69c2d26a08e9d2bc34256c1a942f905ad779cbd1b2474fba80b09b35",
+    "78e4ec6c5fd96dce174594ebf65d67fed9cf0bf351287cb218f773367324d2e0",
+    "1aad610ce65093a5391c805ae4fc7322e1481588082641e553f07dc39728f7de",
+    "40e08a87e874aa63a649d4c3c0987f24309242a269bd1659022fbfabe6759197",
+    "b71a84463b29f4a43acb113eb2bbb2c772f263def2d68ef863cfe2162395a1fc",
+    "3465b6fb722f61f79f7a14dee09fdc0b4bcd514318de01f49b3aaf7a63fc1397",
+    "c61982c3e32edefb0194dc6af4910c1ebf01ebec6c356822965f1bde6fd6f8e2",
+    "36e443a8a4f4fd63fd3d2ca403eb20334d03ce177e90e8ae8ee4aa73fdf5cc08",
+    "dcce4cdd9bf4f3c58c622f622648f7f70e1d0066521e969a940dd44439466802",
+    "acd1cd22c36dfd9388d0f7017eb5d94d33212c0cacb8d2ec1884e216fb25cf70",
+    "9710115858f670c25c62f74f2f91ed3cbf89b607a2bedbe56224351078be5923",
+    "45dead05d96304272b01659785f5fd432dca1443fe2545dd4d822a72b2763c75",
+    "96a3f1b2b0e8439613f7e6130fbe27fe2a2b8d3641381c624cfdceb550d2fc8f",
+    "686f100722f7cf5a784b1789ce2c56ebf6eded30da7025d1e417cb35a8a0fc35"
+  ],
+  "batches": [
+    {
+      "count": 7,
+      "hour": "2026-12-29T00",
+      "root": "9f0eb0ea69c2d26a08e9d2bc34256c1a942f905ad779cbd1b2474fba80b09b35"
+    },
+    {
+      "count": 3,
+      "hour": "2026-12-29T01",
+      "root": "78e4ec6c5fd96dce174594ebf65d67fed9cf0bf351287cb218f773367324d2e0"
+    },
+    {
+      "count": 4,
+      "hour": "2026-12-29T02",
+      "root": "1aad610ce65093a5391c805ae4fc7322e1481588082641e553f07dc39728f7de"
+    },
+    {
+      "count": 8,
+      "hour": "2026-12-29T03",
+      "root": "40e08a87e874aa63a649d4c3c0987f24309242a269bd1659022fbfabe6759197"
+    },
+    {
+      "count": 5,
+      "hour": "2026-12-29T04",
+      "root": "b71a84463b29f4a43acb113eb2bbb2c772f263def2d68ef863cfe2162395a1fc"
+    },
+    {
+      "count": 4,
+      "hour": "2026-12-29T05",
+      "root": "3465b6fb722f61f79f7a14dee09fdc0b4bcd514318de01f49b3aaf7a63fc1397"
+    },
+    {
+      "count": 4,
+      "hour": "2026-12-29T06",
+      "root": "c61982c3e32edefb0194dc6af4910c1ebf01ebec6c356822965f1bde6fd6f8e2"
+    },
+    {
+      "count": 4,
+      "hour": "2026-12-29T07",
+      "root": "36e443a8a4f4fd63fd3d2ca403eb20334d03ce177e90e8ae8ee4aa73fdf5cc08"
+    },
+    {
+      "count": 4,
+      "hour": "2026-12-29T08",
+      "root": "dcce4cdd9bf4f3c58c622f622648f7f70e1d0066521e969a940dd44439466802"
+    },
+    {
+      "count": 4,
+      "hour": "2026-12-29T09",
+      "root": "acd1cd22c36dfd9388d0f7017eb5d94d33212c0cacb8d2ec1884e216fb25cf70"
+    },
+    {
+      "count": 7,
+      "hour": "2026-12-29T10",
+      "root": "9710115858f670c25c62f74f2f91ed3cbf89b607a2bedbe56224351078be5923"
+    },
+    {
+      "count": 3,
+      "hour": "2026-12-29T11",
+      "root": "45dead05d96304272b01659785f5fd432dca1443fe2545dd4d822a72b2763c75"
+    },
+    {
+      "count": 5,
+      "hour": "2026-12-29T12",
+      "root": "96a3f1b2b0e8439613f7e6130fbe27fe2a2b8d3641381c624cfdceb550d2fc8f"
+    },
+    {
+      "count": 4,
+      "hour": "2026-12-29T13",
+      "root": "686f100722f7cf5a784b1789ce2c56ebf6eded30da7025d1e417cb35a8a0fc35"
+    }
+  ],
+  "daily_root": "b83870844e6f77885eb76137525417c39359aa3f886ecdb2aa097db538518970",
+  "day": "2026-12-29",
+  "merkle_root": "ddf25d4d012145126516f49e78ea09806389c74a9b3270140f40bd04b26132f1",
+  "name": "ORBIT Network Chain",
+  "prev_daily_root": "9dfe8cf0328433b8e7ee7f295deb7fd85b05ea28e8c5b14f6d1e9faf3c19a86c",
+  "root_sig": "tXGlbth57MXCCisMF9Se8uwzzs+FwCYrgGf6wM3ET28kVfDcgYmxj00KZ77UMLNHtRiWddnOTigonxvDBTCgBw==",
+  "root_signer": "98e6e1d9ca15ff36",
+  "v": 1
+}

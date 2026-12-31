@@ -1,0 +1,12 @@
+{
+  "day": "2026-12-29",
+  "daily_root": "b83870844e6f77885eb76137525417c39359aa3f886ecdb2aa097db538518970",
+  "state": "bitcoin_attested",
+  "stamped_at_utc": "2026-12-31T12:21:58Z",
+  "bitcoin_block_height": 982456,
+  "bitcoin_block_heights": [
+    982456
+  ],
+  "proof_sha256": "7af1591ce6625d065d35c968bcbdd4135dfe4f9a96ff7254b8ea3bd4b8359578",
+  "last_checked_utc": "2026-12-31T15:04:13Z"
+}
